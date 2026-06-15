@@ -1,0 +1,68 @@
+# Environment variables
+
+.env
+.env.*
+!.env.example
+
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+
+# IDEs
+
+.idea/
+.vscode/
+
+# macOS
+
+.DS_Store
+
+# Logs
+
+*.log
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Mypy
+
+.mypy_cache/
+
+# Ruff
+
+.ruff_cache/
+
+# LangChain / local caches
+
+.cache/
+
+# Secrets
+
+secrets.json
+credentials.json
+
+# FastAPI
+
+*.db
+sqlite.db
